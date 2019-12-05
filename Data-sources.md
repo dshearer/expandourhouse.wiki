@@ -13,7 +13,9 @@ Actual voters:
 - https://electionlab.mit.edu/data
 - http://history.house.gov/Institution/Election-Statistics/Election-Statistics/
 
-District geo info: US Census
+District geo info:
+- US Census
+- http://cdmaps.polisci.ucla.edu/
 
 
 # State
@@ -23,6 +25,8 @@ Population:
 Eligible voters (CVAP): https://www.census.gov/programs-surveys/decennial-census/data/datasets/rdo.All.html -> Citizen Voting Age by Race and Ethnicity
 
 Actual voters: 
+
+Historical state borders: https://publications.newberry.org/ahcbp/downloads/united_states.html
 
 
 # Country
