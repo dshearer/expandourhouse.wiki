@@ -12,8 +12,8 @@ Eligible voters (CVAP) (but only for recent years): https://www.census.gov/progr
 Actual voters: 
 - https://electionlab.mit.edu/data
 - http://history.house.gov/Institution/Election-Statistics/Election-Statistics/
-- https://dl.tufts.edu/concern/generic_objects/df65vm493
--  IPUMS NHGIS (district-level for most congresses since 1969)
+- https://elections.lib.tufts.edu/
+- IPUMS NHGIS (district-level for most congresses since 1969)
 
 District geo info:
 - US Census
