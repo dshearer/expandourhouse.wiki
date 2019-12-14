@@ -19,6 +19,10 @@ District geo info:
 - US Census
 - http://cdmaps.polisci.ucla.edu/
 
+Other facts:
+- In early days, some states with multiple reps just voted for them at-large.  Connecticut is an example.
+- Since 1967, federal law has mandated representation by district, with one rep per district
+
 
 # State
 
