@@ -10,10 +10,10 @@ Population: https://www.census.gov/mycd/
 Eligible voters (CVAP) (but only for recent years): https://www.census.gov/programs-surveys/decennial-census/data/datasets/rdo.All.html -> Citizen Voting Age by Race and Ethnicity
 
 Actual voters: 
-- https://electionlab.mit.edu/data
-- http://history.house.gov/Institution/Election-Statistics/Election-Statistics/
-- https://elections.lib.tufts.edu/
-- IPUMS NHGIS (district-level for most congresses since 1969)
+- https://electionlab.mit.edu/data: district-level turnout since 1976
+- http://history.house.gov/Institution/Election-Statistics/Election-Statistics/: district-level turnout since 1920, but in PDF
+- https://elections.lib.tufts.edu/: some district-level turnout for all congresses
+- IPUMS NHGIS: district-level turnout for most congresses since 1969
 
 District geo info:
 - US Census
