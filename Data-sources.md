@@ -12,7 +12,7 @@ Eligible voters (CVAP) (but only for recent years): https://www.census.gov/progr
 Actual voters: 
 - https://electionlab.mit.edu/data: district-level turnout since 1976
 - http://history.house.gov/Institution/Election-Statistics/Election-Statistics/: district-level turnout since 1920, but in PDF
-- https://elections.lib.tufts.edu/: some district-level turnout for all congresses
+- https://elections.lib.tufts.edu/: some district-level turnout from 1st congress to 1825
 - IPUMS NHGIS: district-level turnout for most congresses since 1969
 
 District geo info:
