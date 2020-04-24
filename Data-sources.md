@@ -23,6 +23,9 @@ Other facts:
 - In early days, some states with multiple reps just voted for them at-large.  Connecticut is an example.
 - Since 1967, federal law has mandated representation by district, with one rep per district
 
+Historical legislators (good for getting info about historical districts):
+- https://github.com/unitedstates/congress-legislators
+
 
 # State
 
